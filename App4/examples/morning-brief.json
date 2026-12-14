@@ -1,0 +1,10 @@
+{
+  "name": "morning-brief",
+  "goal": "Fetch https://news.ycombinator.com and https://text.npr.org, then write a file called briefs/morning-brief.md containing a '# Morning Brief' heading, the top 5 tech headlines, and the top 5 world headlines, each as a bullet with one line of context.",
+  "criteria": [
+    { "check": "file_exists", "path": "briefs/morning-brief.md" },
+    { "check": "file_contains", "path": "briefs/morning-brief.md", "text": "# Morning Brief" },
+    { "check": "file_min_bytes", "path": "briefs/morning-brief.md", "bytes": 400 }
+  ],
+  "heal_cycles": 2
+}

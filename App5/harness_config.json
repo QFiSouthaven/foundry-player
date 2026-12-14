@@ -1,0 +1,10 @@
+{
+  "endpoint": "http://127.0.0.1:1234/v1",
+  "api_key": "",
+  "model": "",
+  "temperature": 0.2,
+  "max_steps": 32,
+  "request_timeout_sec": 600,
+  "auto_approve_shell": true,
+  "workspace": "workspace"
+}

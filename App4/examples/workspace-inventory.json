@@ -1,0 +1,8 @@
+{
+  "name": "workspace-inventory",
+  "goal": "List everything in the workspace, then write inventory.md describing each file and folder in one line each, and save a memory entry titled 'workspace inventory' summarizing what exists so future sessions start warm.",
+  "criteria": [
+    { "check": "file_exists", "path": "inventory.md" },
+    { "check": "answer_contains", "text": "inventory" }
+  ]
+}

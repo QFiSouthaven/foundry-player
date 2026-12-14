@@ -1,0 +1,14 @@
+{
+  "harness_dir": "../App5",
+  "endpoint": "",
+  "api_key": "",
+  "model": "",
+  "temperature": 0.4,
+  "max_steps": 24,
+  "request_timeout_sec": 600,
+  "poll_seconds": 20,
+  "heal_cycles": 2,
+  "allow_shell": false,
+  "workspace": "",
+  "memory_dir": ""
+}

@@ -1,0 +1,76 @@
+{
+    "name": "client-acquisition-pipeline",
+    "description": "Full pipeline: scrape → analytics → contact → build → demo → payment → deliver",
+    "steps": [
+        {
+            "id": 1,
+            "name": "scrape_potential_clients",
+            "system": "harness",
+            "task": "Scrape the web for SaaS companies that need cold email sequences. Focus on companies with recent funding, product launches, or hiring spikes. Save to leads/potential_clients.json",
+            "criteria": [
+                {"check": "file_exists", "path": "leads/potential_clients.json"},
+                {"check": "file_min_bytes", "path": "leads/potential_clients.json", "bytes": 500}
+            ]
+        },
+        {
+            "id": 2,
+            "name": "analytics_fastest_payout",
+            "system": "harness",
+            "task": "Analyze potential_clients.json. Rank by: 1) Company size (smaller = faster decisions), 2) Recent funding (has budget), 3) Hiring in sales/marketing (need emails now), 4) Competitor activity (urgent). Save ranked list to leads/ranked_clients.json",
+            "criteria": [
+                {"check": "file_exists", "path": "leads/ranked_clients.json"},
+                {"check": "file_min_bytes", "path": "leads/ranked_clients.json", "bytes": 300}
+            ]
+        },
+        {
+            "id": 3,
+            "name": "contact_for_offer",
+            "system": "harness",
+            "task": "For the top 3 ranked clients, personalize the email_sequence.txt template with their company info, send to their contact email, and track responses in leads/outreach_log.json",
+            "criteria": [
+                {"check": "file_exists", "path": "leads/outreach_log.json"},
+                {"check": "file_min_bytes", "path": "leads/outreach_log.json", "bytes": 200}
+            ]
+        },
+        {
+            "id": 4,
+            "name": "build_basic_mvp",
+            "system": "codex",
+            "task": "Build a basic MVP: a simple web page (index.html) that shows a sample email sequence for a SaaS company. Include: hero section, sample emails, pricing, and a contact form. Make it look professional.",
+            "criteria": [
+                {"check": "file_exists", "path": "mvp/index.html"},
+                {"check": "file_min_bytes", "path": "mvp/index.html", "bytes": 2000}
+            ]
+        },
+        {
+            "id": 5,
+            "name": "present_demo",
+            "system": "harness",
+            "task": "Create a demo presentation (demo_presentation.md) that walks through: 1) The problem (cold emails failing), 2) The solution (your email sequences), 3) Sample results, 4) Pricing, 5) Next steps. Save to leads/demo_presentation.md",
+            "criteria": [
+                {"check": "file_exists", "path": "leads/demo_presentation.md"},
+                {"check": "file_min_bytes", "path": "leads/demo_presentation.md", "bytes": 500}
+            ]
+        },
+        {
+            "id": 6,
+            "name": "accept_payment",
+            "system": "harness",
+            "task": "Create a payment tracking system (leads/payment_tracker.json) that tracks: client name, amount, status (pending/paid), payment method, date. Add a sample entry for a $97 payment.",
+            "criteria": [
+                {"check": "file_exists", "path": "leads/payment_tracker.json"},
+                {"check": "file_min_bytes", "path": "leads/payment_tracker.json", "bytes": 200}
+            ]
+        },
+        {
+            "id": 7,
+            "name": "deliver_product",
+            "system": "harness",
+            "task": "Create the final deliverable: a complete email sequence package (leads/deliverables/final_sequence.md) that includes: 1) 3-email sequence, 2) A/B test subject lines, 3) Tone options, 4) Follow-up templates, 5) Tracking guide.",
+            "criteria": [
+                {"check": "file_exists", "path": "leads/deliverables/final_sequence.md"},
+                {"check": "file_min_bytes", "path": "leads/deliverables/final_sequence.md", "bytes": 1000}
+            ]
+        }
+    ]
+}

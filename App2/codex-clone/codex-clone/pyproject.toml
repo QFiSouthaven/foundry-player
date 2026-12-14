@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codexclone"
+version = "0.1.0"
+description = "An open, provider-agnostic clone of the OpenAI Codex CLI: a terminal coding agent that works with OpenAI, OpenRouter, Ollama, LM Studio, or any OpenAI-compatible endpoint."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "codexclone" }]
+keywords = ["agent", "cli", "coding-assistant", "codex", "llm"]
+dependencies = []
+
+[project.scripts]
+codexclone = "codexclone.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["codexclone*"]

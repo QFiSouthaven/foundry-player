@@ -1,0 +1,8 @@
+{
+  "name": "nightly-journal",
+  "goal": "Recall recent memories about missions and decisions, then append a dated entry to journal.md summarizing what has been accomplished lately and what should happen next.",
+  "criteria": [
+    { "check": "file_exists", "path": "journal.md" }
+  ],
+  "not_before": "2026-08-02T06:00:00"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "opp_1785780058_1",
+    "title": "E-commerce product filter widget",
+    "source": "Upwork",
+    "budget": "$500-1000",
+    "tech_stack": [
+      "React",
+      "Node.js"
+    ],
+    "deadline": "2 weeks",
+    "description": "Need a product filtering system with advanced search capabilities",
+    "status": "new",
+    "timestamp": "2026-08-03T13:00:58.504243"
+  },
+  {
+    "id": "opp_1785780058_2",
+    "title": "AI-powered resume parser",
+    "source": "GitHub",
+    "budget": "$800-1500",
+    "tech_stack": [
+      "Python",
+      "FastAPI"
+    ],
+    "deadline": "3 weeks",
+    "description": "Build an AI system to parse and extract data from resumes",
+    "status": "new",
+    "timestamp": "2026-08-03T13:00:58.504243"
+  },
+  {
+    "id": "opp_1785780058_3",
+    "title": "Real-time chat application",
+    "source": "Stack Overflow",
+    "budget": "$1000-2000",
+    "tech_stack": [
+      "Vue.js",
+      "Socket.io"
+    ],
+    "deadline": "4 weeks",
+    "description": "Need a real-time messaging app with file sharing capabilities",
+    "status": "new",
+    "timestamp": "2026-08-03T13:00:58.504243"
+  }
+]

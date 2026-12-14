@@ -1,0 +1,14 @@
+{
+    "endpoint": "http://127.0.0.1:1234/v1",
+    "api_key": "",
+    "model": "qwen3.6-35b-a3b-uncensored-genesis-hermes-v6",
+    "temperature": 0.2,
+    "max_steps": 32,
+    "request_timeout_sec": 600,
+    "auto_approve_shell": true,
+    "workspace": "C:\\Dev\\Claude\\Projects\\Stuff\\App5\\workspace",
+    "memory_dir": "C:\\Dev\\Claude\\Projects\\Stuff\\App5\\memory",
+    "codex_clone_dir": "C:\\Dev\\codex-clone\\codex-clone",
+    "conductor_dir": "C:\\Dev\\Claude\\Projects\\Stuff\\App4",
+    "harness_dir": "C:\\Dev\\Claude\\Projects\\Stuff\\App5"
+}

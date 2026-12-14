@@ -1,0 +1,12 @@
+{
+  "last_run": "2026-08-03T13:00:58.503239",
+  "cycle_count": 5,
+  "status": "idle",
+  "current_phase": "completed",
+  "errors": [
+    {
+      "timestamp": "2026-08-03T11:57:48.400442",
+      "error": "Object of type WindowsPath is not JSON serializable"
+    }
+  ]
+}
